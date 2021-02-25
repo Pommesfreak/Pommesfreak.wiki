@@ -1,4 +1,4 @@
-The Tool covers following features:
+The Tool covers following features:\n
 -add a Pokemon and its name as well as its counter will be saved after closing the tool.
 -you can choose between 3 different intervals: 1, 2 and 5.
 -each time you press the forward or backward hotkey, the counter increases/decreases.
